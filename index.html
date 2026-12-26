@@ -144,6 +144,7 @@ button.mini{padding:3px 8px;font-size:.8em;border-radius:8px}#salaV .principal{b
 :root[data-g=real] #stitulo::before{content:"🎱 "}:root[data-g=meio] #stitulo::before{content:"🏆 "}:root[data-g=classico] #stitulo::before{content:"♣ "}:root[data-g=neon] #stitulo::before{content:"⚡ "}
 :root[data-g^=p] #stitulo::before{content:"👾 "}:root[data-g=caderno] #stitulo::before{content:"📓 "}:root[data-g=terminal] #stitulo::before{content:">_ "}:root[data-g=espaco] #stitulo::before{content:"🚀 "}
 @media(max-width:700px){.times{grid-template-columns:1fr}}
+#j2{display:none}main[data-c3="1"] #j2{display:block}.times.t3{grid-template-columns:repeat(4,1fr)}@media(max-width:700px){.times,.times.t3{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Orbitron:wght@700&family=Press+Start+2P&family=VT323&family=Audiowide&family=Nunito:wght@600&display=swap">
 </head><body><main data-v="conta">
@@ -155,7 +156,7 @@ button.mini{padding:3px 8px;font-size:.8em;border-radius:8px}#salaV .principal{b
 <div class="q vazio" style="grid-area:x"></div><div class="q vazio" style="grid-area:b"></div><div class="q vazio" style="grid-area:y"></div>
 <section id="centro">
 <div id="conta"><strong id="tit">Crie sua conta</strong><label for="nome">Seu apelido</label><input id="nome" maxlength="16" autocomplete="nickname"><label for="email">E-mail</label><input id="email" type="email" autocomplete="email"><label for="senha">Senha</label><input id="senha" type="password"><label id="lf">Foto (opcional) <input id="foto" type="file" accept="image/*"></label><button id="criar">Criar conta</button><button id="outra">Já tenho conta: entrar</button><button id="anon" style="margin-top:0">Jogar sem conta</button><span id="erro" aria-live="polite"></span></div>
-<div id="menu"><div id="sasala" class="cartao" hidden><span>Você está em uma sala.</span><button id="voltasala">Voltar à sala</button></div><strong class="sec">Neste dispositivo</strong><div class="grade"><button data-m="dois"><b>🎱 Dois jogadores</b><small>Bola 8, no mesmo dispositivo</small></button><button data-m="cpu"><b>🤖 Contra o computador</b><small>Bola 8, você contra a máquina</small></button><button data-m="nove"><b>9️⃣ Bola 9</b><small>Dois jogadores, vence quem encaçapa a 9</small></button><button data-m="tempo"><b>⏱️ Contra o relógio</b><small>2 minutos para encaçapar o máximo</small></button><button data-m="treino"><b>🎯 Treino livre</b><small>Sem regras, só prática</small></button><button data-m="2v2"><b>👥 2 contra 2</b><small>Bola 8 em duplas, 4 jogadores</small></button><button data-m="9v2"><b>🏆 Bola 9 em equipe</b><small>Duplas, 4 jogadores</small></button><button data-m="rel2"><b>⏳ Relógio em equipe</b><small>Duplas disputam pontos em 2 minutos</small></button><button data-m="rev"><b>🔄 Revezamento</b><small>Cada tacada passa a vez, 4 jogadores</small></button><button data-m="coop"><b>🤝 Cooperativo</b><small>Duas bolas brancas, limpem a mesa juntos</small></button></div><strong class="sec">Online</strong><div class="cartao online"><label>Jogo: <select id="tipo"><option value="dois">Bola 8</option><option value="nove">Bola 9</option><option value="2v2">2 contra 2 (bola 8, 4 pessoas)</option><option value="9v2">Bola 9 em equipe (4 pessoas)</option><option value="rel2">Relógio em equipe (4 pessoas)</option><option value="rev">Revezamento 2 contra 2 (4 pessoas)</option><option value="coop">Cooperativo, 2 bolas brancas (4 pessoas)</option></select></label><button id="criasala">Criar sala</button><div class="linha2"><input id="cod" maxlength="5" placeholder="Código da sala" aria-label="Código da sala"> <button id="entrasala">Entrar na sala</button></div><p id="on" aria-live="polite"></p></div></div>
+<div id="menu"><div id="sasala" class="cartao" hidden><span>Você está em uma sala.</span><button id="voltasala">Voltar à sala</button></div><strong class="sec">Neste dispositivo</strong><div class="grade"><button data-m="dois"><b>🎱 Dois jogadores</b><small>Bola 8, no mesmo dispositivo</small></button><button data-m="cpu"><b>🤖 Contra o computador</b><small>Bola 8, você contra a máquina</small></button><button data-m="c3"><b>🔺 Sinuca de 3</b><small>1v1v1, cada um por si, 3 jogadores</small></button><button data-m="nove"><b>9️⃣ Bola 9</b><small>Dois jogadores, vence quem encaçapa a 9</small></button><button data-m="tempo"><b>⏱️ Contra o relógio</b><small>2 minutos para encaçapar o máximo</small></button><button data-m="treino"><b>🎯 Treino livre</b><small>Sem regras, só prática</small></button><button data-m="2v2"><b>👥 2 contra 2</b><small>Bola 8 em duplas, 4 jogadores</small></button><button data-m="9v2"><b>🏆 Bola 9 em equipe</b><small>Duplas, 4 jogadores</small></button><button data-m="rel2"><b>⏳ Relógio em equipe</b><small>Duplas disputam pontos em 2 minutos</small></button><button data-m="rev"><b>🔄 Revezamento</b><small>Cada tacada passa a vez, 4 jogadores</small></button><button data-m="coop"><b>🤝 Cooperativo</b><small>Duas bolas brancas, limpem a mesa juntos</small></button></div><strong class="sec">Online</strong><div class="cartao online"><label>Jogo: <select id="tipo"><option value="dois">Bola 8</option><option value="nove">Bola 9</option><option value="c3">Sinuca de 3, 1v1v1 (3 pessoas)</option><option value="2v2">2 contra 2 (bola 8, 4 pessoas)</option><option value="9v2">Bola 9 em equipe (4 pessoas)</option><option value="rel2">Relógio em equipe (4 pessoas)</option><option value="rev">Revezamento 2 contra 2 (4 pessoas)</option><option value="coop">Cooperativo, 2 bolas brancas (4 pessoas)</option></select></label><button id="criasala">Criar sala</button><div class="linha2"><input id="cod" maxlength="5" placeholder="Código da sala" aria-label="Código da sala"> <button id="entrasala">Entrar na sala</button></div><p id="on" aria-live="polite"></p></div></div>
 <div id="perfil"><label id="troca"><img id="av" alt="Foto do perfil" width="96" height="96"><input id="foto2" type="file" accept="image/*" aria-label="Trocar foto"></label>
 <div id="linha"><strong id="ola"></strong><button id="amz" hidden></button></div>
 <div id="caixa"><textarea id="desc" maxlength="200" aria-label="Descrição"></textarea><ul id="hist" hidden></ul><div id="am" hidden><input id="amigo" maxlength="16" placeholder="Apelido" aria-label="Apelido do jogador"> <button id="add">Ver perfil</button> <span id="nao" aria-live="polite"></span><ul id="res"></ul><ul id="amigos"></ul></div></div>
@@ -163,7 +164,7 @@ button.mini{padding:3px 8px;font-size:.8em;border-radius:8px}#salaV .principal{b
 <button id="sair">Sair da conta</button></div>
 <div id="config"><strong>Configurações</strong><strong class="sec">Som</strong><div class="cartao"><div class="som"><label><input type="checkbox" id="som-geral" checked> Volume geral</label><input type="range" id="vol-geral" min="0" max="100" value="70" aria-label="Volume: Volume geral"></div><div class="som"><label><input type="checkbox" id="som-jogo" checked> Efeitos do jogo (tacada, bolas, tabelas, caçapas)</label><input type="range" id="vol-jogo" min="0" max="100" value="70" aria-label="Volume: Efeitos do jogo (tacada, bolas, tabelas, caçapas)"></div><div class="som"><label><input type="checkbox" id="som-menu" checked> Menu (cliques e avisos)</label><input type="range" id="vol-menu" min="0" max="100" value="70" aria-label="Volume: Menu (cliques e avisos)"></div></div><strong class="sec">Gráfico</strong><div id="tiles" class="grade"></div><label hidden>Gráfico: <select id="g"><option value="real">Realista</option><option value="meio">Intermediário</option><option value="classico">Clássico simples</option><option value="neon">Neon</option><option value="pixel">Pixel 8 bits</option><option value="px16">Pixel 16 bits</option><option value="px32">Pixel 32 bits</option><option value="caderno">Desenho no caderno</option><option value="terminal">Terminal antigo</option><option value="espaco">Espaço sideral</option></select></label></div>
 <div id="salaV"></div>
-<div id="jogo"><div class="p"><div id="j0"></div><div id="j1"></div></div><canvas id="c" width="840" height="440"></canvas><div id="baixo"><div id="esq"><p id="m" aria-live="polite"></p><button id="forca">Segure para carregar a força</button><p>Mire com o mouse. Segure <b>Shift</b> ou o botão do meio (scroll) para carregar a força e solte para dar a tacada. No celular, toque na mesa para mirar e segure o botão acima. Esc cancela.</p><button id="lobbyBtn" hidden>Voltar à sala</button><button id="troca">Trocar bola branca (teclas 1 e 2)</button><button id="n">Novo jogo</button></div><div id="cbw"><canvas id="cb" width="176" height="176" tabindex="0" role="img" aria-label="Onde bater na bola branca. Arraste ou use as setas. Duplo clique centraliza."></canvas><small>Onde bater</small></div></div></div>
+<div id="jogo"><div class="p"><div id="j0"></div><div id="j1"></div><div id="j2"></div></div><canvas id="c" width="840" height="440"></canvas><div id="baixo"><div id="esq"><p id="m" aria-live="polite"></p><button id="forca">Segure para carregar a força</button><p>Mire com o mouse. Segure <b>Shift</b> ou o botão do meio (scroll) para carregar a força e solte para dar a tacada. No celular, toque na mesa para mirar e segure o botão acima. Esc cancela.</p><button id="lobbyBtn" hidden>Voltar à sala</button><button id="troca">Trocar bola branca (teclas 1 e 2)</button><button id="n">Novo jogo</button></div><div id="cbw"><canvas id="cb" width="176" height="176" tabindex="0" role="img" aria-label="Onde bater na bola branca. Arraste ou use as setas. Duplo clique centraliza."></canvas><small>Onde bater</small></div></div></div>
 </section></main><div id="convite" role="alert" hidden></div>
 <div id="escolha" role="dialog" aria-label="Escolher o modo do convite" hidden></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
@@ -171,20 +172,20 @@ button.mini{padding:3px 8px;font-size:.8em;border-radius:8px}#salaV .principal{b
 const c=document.getElementById('c'),x=c.getContext('2d'),$=i=>document.getElementById(i);
 const R=11,L=30,T=30,D=810,B=410,H=[[L-9,T-9],[420,T-12],[D+9,T-9],[L-9,B+9],[420,B+12],[D+9,B+9]];
 const COR=['#fff','#f2c200','#1553b7','#c8231c','#5b2a86','#e8710a','#0f7a3d','#7a1f2b','#111'];
-let b,v,g,fim,d,tac,modo='dois',tempo,tiros,pts,espera=0,sala=null,idx=[0,0],pt2=[0,0],sel=0,hc=0,snapN=0,ox=0,oy=0,vista='conta',jogando=false,perfil=null,gravado=false;
+let b,v,g,fim,d,tac,modo='dois',tempo,tiros,pts,espera=0,sala=null,s_elim=[],idx=[0,0],pt2=[0,0],sel=0,hc=0,snapN=0,ox=0,oy=0,vista='conta',jogando=false,perfil=null,gravado=false;
 const msg=t=>$('m').textContent=t;
 function novo(){
  b=[{n:0,x:230,y:220,vx:0,vy:0}];
  const nove=n9(),o=nove?[1,2,3,4,9,5,6,7,8]:[1,9,2,10,8,3,11,4,12,5,13,6,14,7,15],fila=nove?[1,2,3,2,1]:[1,2,3,4,5];let k=0;
  fila.forEach((n,i)=>{for(let j=0;j<n;j++)b.push({n:o[k++],x:580+i*19.3,y:220+(j-(n-1)/2)*22.3,vx:0,vy:0})});
- v=0;g=[0,0];idx=[0,0];fim=false;gravado=false;d=null;tac=null;tempo=120000;tiros=pts=espera=0;pt2=[0,0];if(!sala)sel=0;document.querySelector('main').dataset.coop=modo=='coop'&&!sala?'1':'';if(modo=='coop'){tempo=0;b[0].y=170;b.splice(1,0,{n:0,eq:1,x:230,y:270,vx:0,vy:0});tac={cai:[],primeira:0}}
- msg({nove:'Acerte sempre a bola de menor número. Quem encaçapar a 9 vence.',treino:'Treino livre, sem regras.',rel2:'Contra o relógio em equipe: 2 minutos. Vale mais bolas encaçapadas. A branca caindo tira 1 ponto.',rev:'Revezamento: cada jogador dá uma tacada e a vez passa, mesmo acertando.',coop:'Cooperativo: limpem a mesa juntos! Cada dupla tem a sua bola branca e joga quando quiser.',tempo:'Encaçape o máximo possível. O tempo começa na primeira tacada.'}[modo]||quem(0)+' começa.');hud();
+ v=0;g=[0,0];idx=[0,0];fim=false;gravado=false;d=null;tac=null;tempo=120000;tiros=pts=espera=0;pt2=[0,0];if(!sala)sel=0;document.querySelector('main').dataset.coop=modo=='coop'&&!sala?'1':'';document.querySelector('main').dataset.c3=modo=='c3'?'1':'';s_elim=[];if(modo=='coop'){tempo=0;b[0].y=170;b.splice(1,0,{n:0,eq:1,x:230,y:270,vx:0,vy:0});tac={cai:[],primeira:0}}
+ msg({c3:'Sinuca de 3: cada um tem 5 bolas (1–5, 6–10, 11–15). Encaçape as bolas dos outros e proteja as suas. Vence o último com bolas na mesa.',nove:'Acerte sempre a bola de menor número. Quem encaçapar a 9 vence.',treino:'Treino livre, sem regras.',rel2:'Contra o relógio em equipe: 2 minutos. Vale mais bolas encaçapadas. A branca caindo tira 1 ponto.',rev:'Revezamento: cada jogador dá uma tacada e a vez passa, mesmo acertando.',coop:'Cooperativo: limpem a mesa juntos! Cada dupla tem a sua bola branca e joga quando quiser.',tempo:'Encaçape o máximo possível. O tempo começa na primeira tacada.'}[modo]||quem(0)+' começa.');hud();
 }
 const tipo=n=>n<8?1:2,nome=t=>t==1?'lisas (1–7)':t==2?'listradas (9–15)':'a definir';
 const resta=t=>b.some(q=>q.n&&q.n!=8&&tipo(q.n)==t&&!q.out);
 const EQ=['2v2','9v2','rel2','rev','coop'],eq=()=>EQ.includes(modo),n9=()=>modo=='nove'||modo=='9v2',cue=()=>b[modo=='coop'?sel:0],mmss=ms=>Math.floor(ms/60000)+':'+String(Math.floor(ms/1000)%60).padStart(2,'0'),
  nomeSlot=n=>sala?sala.nomes[n]:n?'Jogador '+(n+1):conta||'Jogador 1',equipe=i=>nomeSlot(i)+' e '+nomeSlot(i+2),slotVez=()=>eq()?v+2*idx[v]:v,venc=i=>eq()?'a equipe de '+equipe(i):quem(i),
- quem=i=>eq()?nomeSlot(i+2*idx[i]):sala?sala.nomes[i]:i?(modo=='cpu'?'Computador':'Jogador 2'):conta||'Jogador 1';
+ quem=i=>modo=='c3'?nomeSlot(i):eq()?nomeSlot(i+2*idx[i]):sala?sala.nomes[i]:i?(modo=='cpu'?'Computador':'Jogador 2'):conta||'Jogador 1';
 let conta='';
 function entra(n){conta=n;$('ola').textContent=n;ve('modos')}
 const sb=window.supabase&&supabase.createClient('https://jtnpbtvfpnxgcdocrlsw.supabase.co','sb_publishable_hYUtTTulZOpVlGV_Ab5-Vg_cgVPrxxy');
@@ -212,7 +213,7 @@ function mostra(){if(!perfil)return;const p=outro||perfil,meu=!outro;$('av').src
   if(r.aceita)e.append(bt('Convidar',()=>convidarAmigo(meuPedido?r.para:r.de,n)),' ');
   e.append(bt(r.aceita?'Remover':meuPedido?'Cancelar':'Recusar',async()=>{await faz(par(r));await amizades();mostra()}));return e}):[li('Nenhum amigo ainda. Procure um jogador pelo apelido.')]));icones()}
 async function abrePerfil(n){$('nao').textContent='';const d=await faz(sb.from('perfis').select().ilike('apelido',n.replace(/[%_\\]/g,'\\$&')).maybeSingle());if(!d)return $('nao').textContent='Não há jogador com esse apelido.';await amizades();outro=d.id==perfil.id?null:{id:d.id,nome:d.apelido,desc:d.descricao,foto:limpa(d.foto)};$('amigo').value='';$('res').replaceChildren();mostra()}
-async function historico(){const h=await faz(sb.from('partidas').select().order('criada',{ascending:false}).limit(20));const nomes={dois:'Bola 8',cpu:'Contra o computador',nove:'Bola 9',tempo:'Contra o relógio',treino:'Treino','2v2':'2 contra 2','9v2':'Bola 9 em equipe',rel2:'Relógio em equipe',rev:'Revezamento',coop:'Cooperativo'};perfil.hist=h.map(x=>new Date(x.criada).toLocaleDateString('pt-BR')+', '+nomes[x.modo]+': '+x.resultado)}
+async function historico(){const h=await faz(sb.from('partidas').select().order('criada',{ascending:false}).limit(20));const nomes={dois:'Bola 8',cpu:'Contra o computador',nove:'Bola 9',tempo:'Contra o relógio',treino:'Treino',c3:'Sinuca de 3','2v2':'2 contra 2','9v2':'Bola 9 em equipe',rel2:'Relógio em equipe',rev:'Revezamento',coop:'Cooperativo'};perfil.hist=h.map(x=>new Date(x.criada).toLocaleDateString('pt-BR')+', '+nomes[x.modo]+': '+x.resultado)}
 async function registra(r){if(!perfil)return;await faz(sb.from('partidas').insert({modo,resultado:r}));await historico();mostra()}
 async function carregar(user){const d=await faz(sb.from('perfis').select().eq('id',user.id).single());perfil={id:user.id,nome:d.apelido,desc:d.descricao,foto:limpa(d.foto),hist:[]};await historico();await amizades();entra(perfil.nome);mostra();escutaConvites()}
 $('criar').onclick=async()=>{const n=$('nome').value.trim(),email=$('email').value.trim(),password=$('senha').value,erro=t=>$('erro').textContent=t;
@@ -237,12 +238,22 @@ $('anon').onclick=()=>{perfil=null;rel=[];entra('Convidado'+(100+Math.floor(Math
 tela(true);
 if(sb)sb.auth.getSession().then(({data})=>{if(data.session)carregar(data.session.user)});
 
-function hud(){const solo=modo=='coop'?['Tempo: '+mmss(tempo)+(tiros?'':' (começa na 1ª tacada)'),'Na mesa: '+b.filter(q=>q.n&&!q.out).length+' · Tacadas: '+tiros]:modo=='rel2'?['⏱ '+Math.ceil(tempo/1000)+' s  '+equipe(0)+': '+pt2[0],equipe(1)+': '+pt2[1]]:modo=='tempo'?['Tempo: '+Math.ceil(tempo/1000)+' s','Bolas: '+pts]:modo=='treino'?['Tacadas: '+tiros,'Encaçapadas: '+pts]:null;
+function hud(){if(modo=='c3'){for(let i=0;i<3;i++){const e=$('j'+i),n_=sobra(i);e.textContent=quem(i)+(n_?'':' (eliminado)');e.className=i==v&&n_?'v':'';if(n_)e.append(' ',...b.filter(q=>q.n>i*5&&q.n<=i*5+5&&!q.out).map(q=>q.n).sort((x,y)=>x-y).map(chip))}return}
+const solo=modo=='coop'?['Tempo: '+mmss(tempo)+(tiros?'':' (começa na 1ª tacada)'),'Na mesa: '+b.filter(q=>q.n&&!q.out).length+' · Tacadas: '+tiros]:modo=='rel2'?['⏱ '+Math.ceil(tempo/1000)+' s  '+equipe(0)+': '+pt2[0],equipe(1)+': '+pt2[1]]:modo=='tempo'?['Tempo: '+Math.ceil(tempo/1000)+' s','Bolas: '+pts]:modo=='treino'?['Tacadas: '+tiros,'Encaçapadas: '+pts]:null;
  for(let i=0;i<2;i++){const e=$('j'+i);e.textContent=solo?solo[i]:(eq()?equipe(i):quem(i))+(n9()?'':': '+nome(g[i]));e.className=(!solo||modo=='rel2')&&i==v&&modo!='coop'?'v':'';if(!solo&&!n9()&&g[i])e.append(' ',...faltam(g[i]))}}
 function faltam(t){let ns=(t==1?[1,2,3,4,5,6,7]:[9,10,11,12,13,14,15]).filter(n=>b.some(q=>q.n==n&&!q.out));if(!ns.length&&b.some(q=>q.n==8&&!q.out))ns=[8];
  return ns.map(n=>{const e=document.createElement('span'),c_=COR[n>8?n-8:n];e.className='mb';e.textContent=n;e.title='Bola '+n;e.style.background=n>8?'linear-gradient(#fff 0 28%,'+c_+' 28% 72%,#fff 72%)':c_;e.style.color=n>8?'#000':(n==1?'#000':'#fff');return e})}
 function repoe(q,a=230){q.out=false;q.x=a;q.y=220;while(b.some(o=>o!==q&&!o.out&&Math.hypot(o.x-q.x,o.y-q.y)<2*R))q.y=T+R+Math.random()*(B-T-2*R)}
 function fimRel(){const a=pt2[0],c_=pt2[1];return a==c_?'Fim! Empate em '+a+' a '+c_+'.':'Fim! A equipe de '+equipe(a>c_?0:1)+' venceu por '+Math.max(a,c_)+' a '+Math.min(a,c_)+'.'}
+const sobra=i=>b.filter(q=>q.n>i*5&&q.n<=i*5+5&&!q.out).length;
+function chip(n){const e=document.createElement('span'),c_=COR[n>8?n-8:n];e.className='mb';e.textContent=n;e.title='Bola '+n;e.style.background=n>8?'linear-gradient(#fff 0 28%,'+c_+' 28% 72%,#fff 72%)':c_;e.style.color=n>8?'#000':(n==1?'#000':'#fff');return e}
+function outraC3(){const branca=b[0].out,enc=tac.cai.filter(n=>n),falta=branca||!tac.primeira;if(branca)repoe(b[0]);
+ const dono=n=>Math.ceil(n/5)-1,acertos=enc.filter(n=>dono(n)!=v),vivos=[0,1,2].filter(i=>sobra(i)>0);
+ if(vivos.length<=1){fim=true;msg(vivos.length?'Fim de jogo: '+quem(vivos[0])+' venceu!':'Fim de jogo: empate!');tac=null;hud();return}
+ const continua=!falta&&acertos.length>0&&sobra(v)>0;if(!continua){let q=v;do{q=(q+1)%3}while(!sobra(q));v=q}
+ const perdeu=[0,1,2].filter(i=>!sobra(i)&&!(s_elim||[]).includes(i));
+ msg((falta?'Falta! ':'')+(perdeu.length?quem(perdeu[0])+' foi eliminado. ':'')+'Vez: '+quem(v)+(continua?' (continua).':'.'));
+ s_elim=[0,1,2].filter(i=>!sobra(i));tac=null;hud()}
 function outra(){const branca=b[0].out,enc=tac.cai.filter(n=>n);if(branca)repoe(b[0]);
  if(n9()){const falta=branca||tac.primeira!=tac.menor;
   if(enc.includes(9)){if(!falta){fim=true;msg(venc(v)+' venceu!')}else repoe(b.find(q=>q.n==9),580)}
@@ -285,6 +296,7 @@ function fisica(){
 }
 const parado=()=>b.every(q=>!q.vx&&!q.vy&&!q.rx&&!q.ry);
 function julga(){
+ if(modo=='c3')return outraC3();
  if(n9()||modo=='treino'||modo=='tempo'||modo=='rel2')return outra();
  const t=g[v],p=tac.primeira,branca=b[0].out;
  const falta=branca||!p||(t?(tac.naOito?p!=8:p==8||tipo(p)!=t):p==8);
@@ -478,18 +490,18 @@ function escutaConvites(){if(conv)sb.removeChannel(conv);
   const fecha=()=>{box.hidden=true;clearTimeout(tConv)};
   box.replaceChildren(nome+' convidou você para a sala ('+nomeJogo[m.jogo]+'). ',bt('Aceitar',()=>{fecha();abreSala(m.cod,1)}),' ',bt('Recusar',fecha));
   box.hidden=false;som('aviso');clearTimeout(tConv);tConv=setTimeout(fecha,60000)}).subscribe()}
-const CAP={dois:1,nove:1,'2v2':2,'9v2':2,rel2:2,rev:2,coop:2},MODOS_ON=Object.keys(CAP),avCache={};
-const nomeJogo={dois:'Bola 8',nove:'Bola 9','2v2':'2 contra 2','9v2':'Bola 9 em equipe',rel2:'Contra o relógio em equipe',rev:'Revezamento 2 contra 2',coop:'Cooperativo'};
+const CAP={dois:1,nove:1,c3:1,'2v2':2,'9v2':2,rel2:2,rev:2,coop:2},MODOS_ON=Object.keys(CAP),avCache={};
+const nomeJogo={dois:'Bola 8',nove:'Bola 9',c3:'Sinuca de 3 (1v1v1)','2v2':'2 contra 2','9v2':'Bola 9 em equipe',rel2:'Contra o relógio em equipe',rev:'Revezamento 2 contra 2',coop:'Cooperativo'};
 function avatar(foto,nome,tam=36){const i=document.createElement('img');i.className='ava';i.width=i.height=tam;i.alt='';i.src=limpa(foto||'')||(avCache[nome]||(avCache[nome]=letra(nome||'?')));return i}
 function envia(t,d){sala.ch.send({type:'broadcast',event:'jogo',payload:{t,...d}})}
 function envL(t,d){if(sala)sala.ch.send({type:'broadcast',event:'lobby',payload:{t,de:sala.id,...d}})}
 function deixa(){if(!sala)return;sb.removeChannel(sala.ch);sala=null;tac=null;$('lobbyBtn').hidden=true}
 const novoCod=()=>Math.random().toString(36).slice(2,7).toUpperCase();
-const timesDe=s=>{const o={1:[],2:[],0:[]};for(const p of s.ppl)o[s.eq[p.t]||0].push(p);return o};
-function ajustaEq(s){const eq={},cap=CAP[s.modo]||1,c={1:0,2:0};
- for(const p of s.ppl){let t=s.eq[p.t];if(t===undefined){t=c[1]<=c[2]?1:2;if(c[t]>=cap)t=c[3-t]<cap?3-t:0}else if(t&&c[t]>=cap)t=0;if(t)c[t]++;eq[p.t]=t}s.eq=eq}
+const nTimes=m=>m=='c3'?3:2,timesDe=s=>{const o={1:[],2:[],3:[],0:[]};for(const p of s.ppl)o[s.eq[p.t]||0].push(p);return o};
+function ajustaEq(s){const eq={},cap=CAP[s.modo]||1,nt=nTimes(s.modo),c={1:0,2:0,3:0};
+ for(const p of s.ppl){let t=s.eq[p.t];if(t===undefined){let m=0,best=99;for(let k=1;k<=nt;k++)if(c[k]<cap&&c[k]<best){best=c[k];m=k}t=m}else if(t>nt||(t&&c[t]>=cap))t=0;if(t)c[t]++;eq[p.t]=t}s.eq=eq}
 function lobbyEnv(){envL('lobby',{lider:sala.lider,modo:sala.modo,eq:sala.eq,jogando:sala.jogando})}
-function mover(id,time){const s=sala,cap=CAP[s.modo]||1;if(![0,1,2].includes(time))return;if(time&&s.ppl.filter(p=>p.t!=id&&s.eq[p.t]==time).length>=cap){s.aviso='Esse time já está cheio.';renderSala();return}s.eq[id]=time;s.aviso='';lobbyEnv();renderSala()}
+function mover(id,time){const s=sala,cap=CAP[s.modo]||1;if(![0,1,2,3].includes(time)||time>nTimes(s.modo))return;if(time&&s.ppl.filter(p=>p.t!=id&&s.eq[p.t]==time).length>=cap){s.aviso='Esse time já está cheio.';renderSala();return}s.eq[id]=time;s.aviso='';lobbyEnv();renderSala()}
 function pedeTime(time){const s=sala;if(s.lider==s.id)mover(s.id,time);else envL('time',{id:s.id,time})}
 function trocaModo(m){const s=sala;if(s.lider!=s.id)return;s.modo=m;ajustaEq(s);s.aviso='';lobbyEnv();renderSala()}
 function passaLider(id){const s=sala;if(s.lider!=s.id||id==s.id)return;s.lider=id;lobbyEnv();renderSala()}
@@ -499,8 +511,8 @@ function aplicaBolas(arr){arr.forEach((a,i)=>{const q=b[i];if(!q)return;q.x=a[1]
 function fotoEstado(){return{s:bolasSnap(),v,g,idx,fim,tempo,tiros,pt2,mov:!parado(),msg:$('m').textContent}}
 function aplicaFoto(m){aplicaBolas(m.s);v=m.v;g=m.g;idx=m.idx;fim=m.fim;tempo=m.tempo;tiros=m.tiros;pt2=m.pt2;if(m.mov){tac={cai:[],primeira:0};sala.remoto=true}msg(m.msg);hud()}
 function iniciaPartida(){const s=sala;if(s.lider!=s.id)return;const T=timesDe(s),cap=CAP[s.modo];
- if(T[1].length!=cap||T[2].length!=cap){s.aviso='Monte os times: '+cap+' jogador'+(cap>1?'es':'')+' em cada time. Quem sobrar vai para espectadores.';renderSala();return}
- s.slots=cap==2?[T[1][0],T[2][0],T[1][1],T[2][1]]:[T[1][0],T[2][0]];s.jogando=true;s.aviso='';lobbyEnv();envL('inicio',infoInicio());comeca({...infoInicio(),de:s.id})}
+ if([1,2,3].slice(0,nTimes(s.modo)).some(k=>T[k].length!=cap)){s.aviso='Monte os times: '+cap+' jogador'+(cap>1?'es':'')+' em cada time. Quem sobrar vai para espectadores.';renderSala();return}
+ s.slots=nTimes(s.modo)==3?[T[1][0],T[2][0],T[3][0]]:cap==2?[T[1][0],T[2][0],T[1][1],T[2][1]]:[T[1][0],T[2][0]];s.jogando=true;s.aviso='';lobbyEnv();envL('inicio',infoInicio());comeca({...infoInicio(),de:s.id})}
 function comeca(m){const s=sala;s.modo=m.modo;modo=m.modo;s.slots=m.slots.map(x=>({t:x}));s.nomes=m.nomes;s.eu=m.slots.indexOf(s.id);s.host=m.de==s.id;s.fila=[];s.remoto=false;s.pronto=true;s.jogando=true;jogando=true;
  novo();sel=modo=='coop'?(s.eu<0?-1:s.eu%2):0;if(m.foto)aplicaFoto(m.foto);$('lobbyBtn').hidden=false;ve('jogo');som('aviso');if(s.eu<0)msg('Você está assistindo. '+$('m').textContent)}
 function renderSala(){const s=sala;if(!s)return;const box=$('salaV'),eu=s.id,lid=s.lider==eu,T=timesDe(s);
@@ -509,11 +521,11 @@ function renderSala(){const s=sala;if(!s)return;const box=$('salaV'),eu=s.id,lid
  const ld=s.ppl.find(p=>p.t==s.lider),info=E('p','Líder: '+(ld?ld.nome:'—')+(lid?' (você)':'')+' 👑');
  const mb=E('div',null,'cartao');mb.append(E('strong','Modo de jogo'));
  if(lid){const gr=E('div',null,'grade');for(const k of MODOS_ON)gr.append(bt(nomeJogo[k],()=>trocaModo(k),k==s.modo?'sel':''));mb.append(gr)}else mb.append(E('p',nomeJogo[s.modo]+' (escolhido pelo líder)'));
- const grid=E('div',null,'times'),col=(n,tit,cor)=>{const c_=E('div',null,'cartao col');c_.style.borderTopColor=cor;c_.append(E('strong',tit+' ('+T[n].length+(n?'/'+CAP[s.modo]:'')+')'));
+ const nt=nTimes(s.modo),grid=E('div',null,'times'+(nt==3?' t3':'')),col=(n,tit,cor)=>{const c_=E('div',null,'cartao col');c_.style.borderTopColor=cor;c_.append(E('strong',tit+' ('+T[n].length+(n?'/'+CAP[s.modo]:'')+')'));
   for(const p of T[n]){const r_=E('div',null,'jog');r_.append(avatar(s.fotos[p.uid],p.nome,32),E('span',p.nome+(p.t==s.lider?' 👑':'')+(p.t==eu?' (você)':'')));
-   if(lid&&p.t!=eu){for(const[x1,tt]of[['T1',1],['T2',2],['Esp.',0]])if(tt!=n)r_.append(bt(x1,()=>mover(p.t,tt),'mini'));r_.append(bt('👑',()=>passaLider(p.t),'mini'))}c_.append(r_)}
+   if(lid&&p.t!=eu){for(const[x1,tt]of[['T1',1],['T2',2],['T3',3],['Esp.',0]])if(tt!=n&&tt<=nt)r_.append(bt(x1,()=>mover(p.t,tt),'mini'));r_.append(bt('👑',()=>passaLider(p.t),'mini'))}c_.append(r_)}
   if(!T[n].some(p=>p.t==eu))c_.append(bt('Entrar aqui',()=>pedeTime(n)));return c_};
- grid.append(col(1,'Time 1','#e53935'),col(2,'Time 2','#1e88e5'),col(0,'Espectadores','#888'));
+ grid.append(col(1,'Time 1','#e53935'),col(2,'Time 2','#1e88e5'),...(nt==3?[col(3,'Time 3','#43a047')]:[]),col(0,'Espectadores','#888'));
  const am=E('div',null,'cartao');am.append(E('strong','Convidar amigos'));const ac=rel.filter(r_=>r_.aceita);
  if(!perfil)am.append(E('p','Entre em uma conta para convidar amigos. Qualquer pessoa entra com o código da sala.'));
  else if(!ac.length)am.append(E('p','Você ainda não tem amigos. Adicione pelo perfil, ou mande o código da sala.'));
